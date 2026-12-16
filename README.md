@@ -5,7 +5,7 @@
 Forward Deployed AI Engineer and AI Solutions Architect · Independent consultant on Upwork since 2011 (80+ engagements, 100% Job Success) · Founder of Investra AI · Karachi, Pakistan · On-site, hybrid or remote
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abdul-qadir-memon-ai)
-[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdul.qadirdev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdul.qadirdeveloper@gmail.com)
 
 ## Results
 
