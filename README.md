@@ -28,7 +28,7 @@ Forward Deployed AI Engineer and AI Solutions Architect · Independent consultan
 ## What I'm working on
 
 - **Investra AI**: an AI FinTech platform, incubated at IBA CED
-- **SupportDesk**: an AI support agent built with the Claude API in my 11-part LinkedIn series *From Chat to Agent*
+- **[SupportDesk](https://github.com/abdul-qadirdeveloper/supportdesk)**: an AI support agent built with the Claude API in my 11-part LinkedIn series *From Chat to Agent*
 - **MQL5**: Expert Advisors, indicators and trading tools, 5+ years ([MQL5 profile](https://www.mql5.com/en/users/aqma))
 
 ## Background
